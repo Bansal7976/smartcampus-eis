@@ -1,0 +1,25 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/ml/models/
+*.pyc
+
+# Database
+backend/smartcampus.db
+
+# Logs
+backend/*.log
+frontend/*.log
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Env
+.env
+backend/.env
+
+# OS
+.DS_Store
+Thumbs.db
